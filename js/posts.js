@@ -13,5 +13,12 @@ var POSTS = [
     url: 'https://medium.com/berkeleyischool/un-x-google-data-commons-hackathon-key-takeaways-verimap-project-highlights-4770b220c23d',
     date: '2026-10-21',
     image: 'assets/blog/verimap-hackathon.jpg'
+  },
+  {
+    title: "Master's Project Develops Forecasting Tool to Optimize Data Center Water Usage",
+    url: 'https://www.ischool.berkeley.edu/news/2025/masters-project-develops-forecasting-tool-optimize-data-center-water-usage',
+    date: '2025-01-24',
+    image: 'assets/hydroscale-wue-types.png',
+    source: 'Berkeley School of Information'
   }
 ];
